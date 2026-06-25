@@ -468,12 +468,29 @@ function App() {
         </section>
 
       </main>
-
       {/* ── Footer ── */}
       <footer className="app-footer">
-        <span>© {new Date().getFullYear()} Attendance Management System</span>
-        <span>{fmtDate(currentDateTime)}</span>
-      </footer>
+  <div className="footer-left">
+    <div className="footer-title">
+     ©Attendance Management System
+    </div>
+
+    <div className="footer-date">
+      {new Date().toLocaleDateString()} |{" "}
+      {new Date().toLocaleTimeString()}
+    </div>
+  </div>
+
+  <div className="footer-right">
+    <div className="footer-made">
+      Made with ❤️ by Vimal P K
+    </div>
+
+    <div className="footer-email">
+      vimalprabhupk@gmail.com
+    </div>
+  </div>
+</footer>
 
     </div>
   );
