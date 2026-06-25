@@ -551,17 +551,69 @@ body {
 /* ══════════════════════════════════════
    FOOTER
 ══════════════════════════════════════ */
+
 .app-footer {
-  position: relative;
-  z-index: 1;
-  background: rgba(0,0,0,0.25);
-  border-top: 1px solid rgba(255,255,255,0.05);
-  padding: 14px 40px;
+  width: 100%;
+  padding: 18px 40px;
+  background: rgba(0, 0, 0, 0.25);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  font-size: 12.5px;
-  color: #5d6269;
+  align-items: center;
+
+  backdrop-filter: blur(10px);
+}
+
+.footer-left,
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-title {
+  font-size: 20spx;
+  font-weight: 700;
+  color: #af9494;
+}
+
+.footer-date {
+  font-size: 13px;
+  color: #b1b7c1;
+}
+
+.footer-made {
+  font-size: 14px;
+  font-weight: 600;
+  color: #c7a6a6;
+  text-align: right;
+}
+
+.footer-email {
+  font-size: 13px;
+  color: #60a5fa;
+  text-align: right;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .app-footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .footer-right,
+  .footer-made,
+  .footer-email {
+    text-align: center;
+  }
+
+  .footer-title {
+    font-size: 20px;
+  }
 }
 
 /* ══════════════════════════════════════
